@@ -2,7 +2,7 @@
 
 SPICE2(Nagel, 1975)의 Gummel-Poon BJT 모델에서 **정규화 베이스 전하 $q_b$** 를 구하는 비선형 식과,
 회로 해석의 Newton-Raphson(NR) 반복에 들어가는 **야코비안**($\partial q_b/\partial V$, $g_m$, $g_o$)을
-C 파일 하나로 구현했다. 코드에는 줄마다 주석을 달았고, 이 문서에는 각 식을 **왜 그렇게 썼는지**(물리적 판단 근거)를 정리했다.
+C 파일 하나로 구현했다. 코드에는 줄마다 주석을 달았고, 이 문서에는 물리적 판단 근거를 정리했다.
 
 ## 빌드와 실행
 
@@ -230,7 +230,7 @@ MNA 행렬에 들어간다 (companion model).
 - $q_1$ 은 공핍 전하의 1차 근사다. 실제 공핍 전하는 전압에 대해 비선형이므로 넓은 전압 범위에서는 오차가 커진다.
 - Kirk 효과(고전류에서의 베이스 확장)와 고주입에서의 $\tau_F$ 변화는 이 모델에 없다.
 
-## 참고문헌
+## Reference
 
 1. H. K. Gummel and H. C. Poon, "An Integral Charge Control Model of Bipolar Transistors,"
    *Bell Syst. Tech. J.*, vol. 49, no. 5, pp. 827–852, 1970.
